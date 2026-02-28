@@ -1,0 +1,155 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<title>Happy Birthday Alisha QT 🎀</title>
+
+<style>
+body {
+    margin: 0;
+    font-family: 'Segoe UI', sans-serif;
+    text-align: center;
+    background: linear-gradient(135deg, #ff9a9e, #fad0c4);
+    overflow-x: hidden;
+    color: white;
+}
+
+h1 {
+    font-size: 50px;
+    margin-top: 40px;
+    animation: fadeIn 3s ease-in-out;
+}
+
+p {
+    font-size: 20px;
+    width: 80%;
+    margin: auto;
+    line-height: 1.8;
+}
+
+.gallery img {
+    width: 250px;
+    border-radius: 20px;
+    margin: 15px;
+    box-shadow: 0px 10px 25px rgba(0,0,0,0.3);
+    transition: 0.4s;
+}
+
+.gallery img:hover {
+    transform: scale(1.08);
+}
+
+button {
+    padding: 15px 30px;
+    font-size: 20px;
+    border: none;
+    border-radius: 50px;
+    background: white;
+    color: #ff4e50;
+    cursor: pointer;
+    margin-top: 30px;
+}
+
+@keyframes fadeIn {
+    from {opacity: 0;}
+    to {opacity: 1;}
+}
+
+/* Confetti */
+.confetti {
+    position: fixed;
+    width: 10px;
+    height: 10px;
+    background: red;
+    top: 0;
+    animation: fall linear forwards;
+}
+
+@keyframes fall {
+    to {
+        transform: translateY(100vh);
+        opacity: 0;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<h1>🎂 Happy Birthday Alisha QT 🎀 🎂</h1>
+
+<h2>You are gonna be old [My Dear friend] 😭😂</h2>
+
+<br>
+
+<div class="gallery">
+    <img src="photo1.jpg">
+    <img src="photo2.jpg">
+    <img src="photo3.jpg">
+</div>
+
+<br><br>
+
+<p>
+My dearest Alisha QT 🎀,<br><br>
+
+Today is not just your birthday… it’s the day the world became more beautiful.  
+You are not just my friend, you are my comfort, my happiness, and my safe place.  
+
+Your smile has the power to fix bad days.  
+Your voice brings peace to chaos.  
+Your presence makes everything better.  
+
+We have shared laughs, silly jokes, emotional talks, and memories that I will carry forever.  
+Even when we fight, even when we don’t talk much… you are always important to me.  
+
+You are growing older 😭😂 but don’t worry… you are also growing more beautiful, more mature, and more amazing every single year.  
+
+I pray that you get all the happiness in the world.  
+May your dreams come true.  
+May your heart always stay soft and kind.  
+
+Thank you for being in my life.  
+Thank you for being YOU.  
+
+No matter what happens in life…  
+I will always be here for you. 💖  
+
+Happy Birthday once again, my precious Alisha QT 🎀  
+
+— From Someone Who Truly Cares 💌
+</p>
+
+<br>
+
+<button onclick="startConfetti()">Click for Surprise 🎉</button>
+
+<br><br>
+
+<!-- Background Music -->
+<audio autoplay loop>
+  <source src="sunre.mp3" type="audio/mpeg">
+</audio>
+
+<script>
+function startConfetti() {
+    for (let i = 0; i < 150; i++) {
+        let confetti = document.createElement("div");
+        confetti.classList.add("confetti");
+        document.body.appendChild(confetti);
+
+        confetti.style.left = Math.random() * window.innerWidth + "px";
+        confetti.style.backgroundColor =
+            "hsl(" + Math.random() * 360 + ", 100%, 50%)";
+        confetti.style.animationDuration =
+            Math.random() * 3 + 2 + "s";
+
+        setTimeout(() => confetti.remove(), 5000);
+    }
+
+    alert("Surpriseeee Alisha QT 🎀 🎉 I love you my bestie 😭😂💖");
+}
+</script>
+
+</body>
+</html>
